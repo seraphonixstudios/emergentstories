@@ -1,0 +1,32 @@
+[
+  {
+    "id": "seraphonix-classic",
+    "name": "Seraphonix Classic",
+    "logo": "../branding/logo.svg",
+    "brandName": "Seraphonix Studios",
+    "colors": {
+      "primary": "#FFD700",
+      "secondary": "#FFB703",
+      "highlight": "#FF8C00",
+      "background": "#0D0D0D",
+      "surface": "#1A1A2E"
+    },
+    "typography": { "heading": "'Orbitron', sans-serif", "body": "'Rajdhani', sans-serif" },
+    "watermark": { "enabled": true, "opacity": 0.25, "position": "bottom-right" }
+  },
+  {
+    "id": "crystalline-dawn",
+    "name": "Crystalline Dawn",
+    "logo": "../branding/logo-dawn.svg",
+    "brandName": "Crystalline Dawn",
+    "colors": {
+      "primary": "#00E5FF",
+      "secondary": "#6EC9FF",
+      "highlight": "#5A8BFF",
+      "background": "#0A0F1A",
+      "surface": "#0F1A2B"
+    },
+    "typography": { "heading": "'Montserrat', sans-serif", "body": "'Inter', sans-serif" },
+    "watermark": { "enabled": true, "opacity": 0.3, "position": "bottom-right" }
+  }
+]
